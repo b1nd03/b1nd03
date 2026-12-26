@@ -1,51 +1,19 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=About%20Me&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35" />
-</p>
+![Blnd Kamaran — Machine learning and cybersecurity](./banner.png)
 
-<img align="right" src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" width="240" alt="Coding GIF" />
+I'm a computer science graduate based in Iraq. I build software that runs locally, from a writing assistant that works offline to a dashboard that explains why a model flagged network traffic.
 
-<h2 align="left">Hi, I'm Blnd 👋</h2>
+[Connect on LinkedIn](https://iq.linkedin.com/in/blnd-kamaran-a83607272)
 
-<h3 align="left">
-AI & Cybersecurity | Machine Learning | Mobile Development
-</h3>
+## Selected projects
 
-<p align="left">
-  <a href="https://iq.linkedin.com/in/blnd-kamaran-a83607272">
-    <img src="https://img.shields.io/badge/LinkedIn-Blnd%20Kamaran-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
+| Project | What you can do | Built with |
+| :--- | :--- | :--- |
+| **[CyberSynth IDS](https://github.com/b1nd03/cybersynth-ids)** | Train an intrusion detection model on network flows, inspect individual predictions, and track changes in the data. | Python, FastAPI, LightGBM, SHAP |
+| **[LocalAI Writer](https://github.com/b1nd03/LocalAIWriter)** | Select text in a Windows app and press a hotkey to correct grammar and phrasing with a local language model. | C#, .NET 8, Ollama |
+| **[AttendAI](https://github.com/b1nd03/AttendAI)** | Review camera check-ins, manage attendance records, and export them as CSV. Video processing stays on the host computer. | Python, TypeScript |
 
-Computer Science graduate building practical solutions with **Python, Machine Learning, Cybersecurity tools, and Flutter apps**.
+## Other tools I use
 
----
-
-### Featured Projects
-
-* **CyberSynth IDS** — AI-driven intrusion detection system
-* **LocalAIWriter** — Offline AI writing assistant
-* **Student Performance Prediction** — ML-based academic prediction system
-
----
-
-### Tech Stack
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,dart,flutter,java,cpp,js,fastapi,flask,mysql,sqlite,git,github,docker,linux,vscode" />
-</p>
-
----
-
-### Interests
-
-`AI` · `Machine Learning` · `Cybersecurity` · `Flutter` · `Local LLMs` · `Educational Technology`
-
----
-
-<p align="center">
-  <i>Building practical AI, security, and mobile solutions.</i>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" />
-</p>
+- **Mobile development** · Flutter and Dart
+- **Backend and data** · Flask, MySQL, and SQLite
+- **Development environment** · Linux, Docker, and Git
