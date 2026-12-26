@@ -1,4 +1,4 @@
-![Blnd Kamaran — Machine learning and cybersecurity](./banner.png)
+![Blnd Kamaran — Machine learning and cybersecurity](./night.gif)
 
 I'm a computer science graduate based in Iraq. I build software that runs locally, from a writing assistant that works offline to a dashboard that explains why a model flagged network traffic.
 
