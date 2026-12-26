@@ -1,19 +1,23 @@
 ![Blnd Kamaran — Machine learning and cybersecurity](./night.gif)
 
-I'm a computer science graduate based in Iraq. I build software that runs locally, from a writing assistant that works offline to a dashboard that explains why a model flagged network traffic.
+I'm **Blnd Kamaran**, a computer science graduate based in Iraq and a prospective master's student. I'm interested in how machine learning models perform when the data they encounter differs from their training data, especially in network security.
 
-[Connect on LinkedIn](https://iq.linkedin.com/in/blnd-kamaran-a83607272)
+[LinkedIn](https://iq.linkedin.com/in/blnd-kamaran-a83607272) · [Project repositories](https://github.com/b1nd03?tab=repositories)
 
-## Selected projects
+## Research project
 
-| Project | What you can do | Built with |
-| :--- | :--- | :--- |
-| **[CyberSynth IDS](https://github.com/b1nd03/cybersynth-ids)** | Train an intrusion detection model on network flows, inspect individual predictions, and track changes in the data. | Python, FastAPI, LightGBM, SHAP |
-| **[LocalAI Writer](https://github.com/b1nd03/LocalAIWriter)** | Select text in a Windows app and press a hotkey to correct grammar and phrasing with a local language model. | C#, .NET 8, Ollama |
-| **[AttendAI](https://github.com/b1nd03/AttendAI)** | Review camera check-ins, manage attendance records, and export them as CSV. Video processing stays on the host computer. | Python, TypeScript |
+### [CyberSynth IDS](https://github.com/b1nd03/cybersynth-ids) · Synthetic data for intrusion detection
 
-## Other tools I use
+**Does adding synthetic network traffic improve intrusion detection?** I compared a LightGBM classifier trained on real network flows with one trained on a mix of real and synthetic flows. I evaluated both on the same held-out set of real traffic.
 
-- **Mobile development** · Flutter and Dart
-- **Backend and data** · Flask, MySQL, and SQLite
-- **Development environment** · Linux, Docker, and Git
+The F1 scores were **0.9916** with real data alone and **0.9920** with synthetic data added. The difference was small. A question I'd like to explore next is whether augmentation helps detect rare attack types when the model encounters traffic from a different network.
+
+[Evaluation report](https://github.com/b1nd03/cybersynth-ids/blob/main/outputs/reports/evaluation_report.md) · [Model card and limitations](https://github.com/b1nd03/cybersynth-ids/blob/main/MODEL_CARD.md) · [Dataset documentation](https://github.com/b1nd03/cybersynth-ids/blob/main/dataset_card.md)
+
+## Applied projects
+
+**[LocalAI Writer](https://github.com/b1nd03/LocalAIWriter)** · C#, .NET 8, Ollama<br>
+I built a Windows writing assistant that revises selected text using a local language model. It works offline, so users can edit private documents without sending text to a cloud service.
+
+**[AttendAI](https://github.com/b1nd03/AttendAI)** · Python, TypeScript<br>
+I built a camera-based attendance application that processes video locally. Administrators can review face samples, verify identity and consent before enrollment, and export attendance records.
