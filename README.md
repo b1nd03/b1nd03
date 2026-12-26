@@ -1,4 +1,4 @@
-![Blnd Kamaran — Machine learning and cybersecurity](./night.gif)
+![Blnd Kamaran — Machine learning and cybersecurity](./snow.gif)
 
 I'm **Blnd Kamaran**, a computer science graduate based in Iraq and a prospective master's student. I'm interested in how machine learning models perform when the data they encounter differs from their training data, especially in network security.
 
