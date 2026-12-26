@@ -1,23 +1,26 @@
 ![Blnd Kamaran — Machine learning and cybersecurity](./snow.gif)
 
-I'm **Blnd Kamaran**, a computer science graduate based in Iraq and a prospective master's student. I'm interested in how machine learning models perform when the data they encounter differs from their training data, especially in network security.
+I'm **Blnd Kamaran**, a software developer based in Iraq. I build tools for network security and desktop apps that run AI models locally. I like giving people control over their data and a way to understand the predictions they see.
 
-[LinkedIn](https://iq.linkedin.com/in/blnd-kamaran-a83607272) · [Project repositories](https://github.com/b1nd03?tab=repositories)
+[LinkedIn](https://iq.linkedin.com/in/blnd-kamaran-a83607272) · [All repositories](https://github.com/b1nd03?tab=repositories)
 
-## Research project
+## Selected projects
 
-### [CyberSynth IDS](https://github.com/b1nd03/cybersynth-ids) · Synthetic data for intrusion detection
+### [CyberSynth IDS](https://github.com/b1nd03/cybersynth-ids) · Network intrusion detection
 
-**Does adding synthetic network traffic improve intrusion detection?** I compared a LightGBM classifier trained on real network flows with one trained on a mix of real and synthetic flows. I evaluated both on the same held-out set of real traffic.
+I built a dashboard for inspecting network traffic, explaining why a model flagged a connection, and tracking changes in traffic patterns. I also tested how adding synthetic traffic affected detection. On the same set of real traffic, the F1 score changed only slightly, from **0.9916** to **0.9920**.
 
-The F1 scores were **0.9916** with real data alone and **0.9920** with synthetic data added. The difference was small. A question I'd like to explore next is whether augmentation helps detect rare attack types when the model encounters traffic from a different network.
+**Python · FastAPI · LightGBM · SHAP**<br>
+[Evaluation report](https://github.com/b1nd03/cybersynth-ids/blob/main/outputs/reports/evaluation_report.md) · [Model details](https://github.com/b1nd03/cybersynth-ids/blob/main/MODEL_CARD.md) · [Dataset documentation](https://github.com/b1nd03/cybersynth-ids/blob/main/dataset_card.md)
 
-[Evaluation report](https://github.com/b1nd03/cybersynth-ids/blob/main/outputs/reports/evaluation_report.md) · [Model card and limitations](https://github.com/b1nd03/cybersynth-ids/blob/main/MODEL_CARD.md) · [Dataset documentation](https://github.com/b1nd03/cybersynth-ids/blob/main/dataset_card.md)
+### [LocalAI Writer](https://github.com/b1nd03/LocalAIWriter) · Offline writing assistant
 
-## Applied projects
+Select text in a Windows app and press a hotkey to fix spelling, grammar, or phrasing. The language model runs on your computer, so your writing stays on your device.
 
-**[LocalAI Writer](https://github.com/b1nd03/LocalAIWriter)** · C#, .NET 8, Ollama<br>
-I built a Windows writing assistant that revises selected text using a local language model. It works offline, so users can edit private documents without sending text to a cloud service.
+**C# · .NET 8 · Ollama**
 
-**[AttendAI](https://github.com/b1nd03/AttendAI)** · Python, TypeScript<br>
-I built a camera-based attendance application that processes video locally. Administrators can review face samples, verify identity and consent before enrollment, and export attendance records.
+### [AttendAI](https://github.com/b1nd03/AttendAI) · Camera-based attendance
+
+AttendAI processes video locally and brings camera check-ins, identity review, and attendance records into one Windows app. Administrators can verify consent before enrollment and export records as CSV.
+
+**Python · TypeScript**
